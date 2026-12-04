@@ -2,7 +2,7 @@
 
 Portafolio de Juan Manuel Peña Úsuga, estudiante de Ingeniería Informática en el Politécnico Colombiano Jaime Isaza Cadavid.
 
-Presenta como proyecto destacado **SeñaCol**, un sistema para que una persona sorda y un funcionario de atención al público conversen en Lengua de Señas Colombiana. Reconoce 126 señas con un Transformer sobre puntos de MediaPipe, con 93,7 % de acierto con 16 personas que el modelo nunca vio, y responde con un avatar 3D. Debajo vienen otros tres proyectos: [WarpSymbolic](https://github.com/juansito17/RegresionSimbolica-PG), que hace regresión simbólica en GPU; UrabáGo, una plataforma de domicilios; y N reinas en GPU. Al final van la experiencia y la formación. El código de SeñaCol, UrabáGo y N reinas es privado, así que la página solo muestra resultados e imágenes.
+Presenta como proyecto destacado **SeñaCol**, un sistema para que una persona sorda y un funcionario de atención al público conversen en Lengua de Señas Colombiana. Reconoce 126 señas con un Transformer sobre puntos de MediaPipe, con 93,7 % de acierto con 16 personas que el modelo nunca vio, y responde con un avatar 3D. Debajo vienen otros cuatro proyectos: un editor académico con asistente de IA, [WarpSymbolic](https://github.com/juansito17/RegresionSimbolica-PG), que hace regresión simbólica en GPU; UrabáGo, una plataforma de domicilios; y N reinas en GPU. Al final van la experiencia y la formación. El código de SeñaCol, del editor, de UrabáGo y de N reinas es privado, así que la página solo muestra resultados e imágenes.
 
 Página: https://juansito17.github.io
 
