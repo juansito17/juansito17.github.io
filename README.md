@@ -1,6 +1,6 @@
-# Portafolio — Juan Manuel Peña Úsuga
+# Portafolio — Juan Manuel Peña Usuga
 
-Portafolio web personal de **Juan Manuel Peña Úsuga**, estudiante de Ingeniería Informática (8.º semestre) en el Politécnico Colombiano Jaime Isaza Cadavid.
+Portafolio web personal de **Juan Manuel Peña Usuga**, estudiante de Ingeniería Informática (8.º semestre) en el Politécnico Colombiano Jaime Isaza Cadavid.
 
 **Sitio en vivo:** https://juansito17.github.io
 
