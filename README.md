@@ -1,38 +1,56 @@
-# juansito17.github.io
+# Portafolio — Juan Manuel Peña Úsuga
 
-Portafolio de Juan Manuel Peña Úsuga, estudiante de Ingeniería Informática en el Politécnico Colombiano Jaime Isaza Cadavid.
+Portafolio web personal de **Juan Manuel Peña Úsuga**, estudiante de Ingeniería Informática (8.º semestre) en el Politécnico Colombiano Jaime Isaza Cadavid.
 
-Presenta como proyecto destacado **SeñaCol**, un sistema para que una persona sorda y un funcionario de atención al público conversen en Lengua de Señas Colombiana. Reconoce 126 señas con un Transformer sobre puntos de MediaPipe, con 93,7 % de acierto con 16 personas que el modelo nunca vio, y responde con un avatar 3D. Debajo vienen otros cuatro proyectos: un [editor académico con asistente de IA](https://github.com/juansito17/Editor_WORD); [WarpSymbolic](https://github.com/juansito17/RegresionSimbolica-PG), que hace regresión simbólica en GPU; UrabáGo, una plataforma de domicilios; y N reinas en GPU. Al final van la experiencia y la formación. El código del editor y el de WarpSymbolic están en GitHub. El de SeñaCol, UrabáGo y N reinas es privado, así que de ellos la página solo muestra resultados e imágenes.
+**Sitio en vivo:** https://juansito17.github.io
 
-Página: https://juansito17.github.io
+---
 
-## Archivos
+## Proyectos
 
-- `index.html`: la página entera, en HTML y CSS, sin dependencias externas ni rastreadores.
-- `img/`: capturas y animaciones de SeñaCol. Cada GIF tiene un `-quieto.png` que se muestra a quien prefiere menos movimiento o pausa las animaciones.
-- `.nojekyll`: GitHub Pages sirve los archivos tal cual, sin procesarlos con Jekyll.
+| Proyecto | Descripción | Tecnologías principales | Código |
+| :--- | :--- | :--- | :--- |
+| **SeñaCol** | Sistema bidireccional de Lengua de Señas Colombiana (LSC) para atención al público. Reconoce 126 señas con un Transformer sobre puntos de MediaPipe (93,7 % top-1 y 98,5 % top-5 con 16 personas no vistas, en CPU) y responde mediante un avatar 3D. | Python, PyTorch, MediaPipe, FastAPI, React 19, TypeScript, three.js, three-vrm | Privado *(en curso)* |
+| **Editor académico con IA** | Editor de documentos académicos con asistente de herramientas: búsqueda web, resolución de DOI y verificación de referencias en Crossref, corrección de citas y exportación a Word (APA 7, IEEE, IEEE 830 e IEEE 829). | Next.js, TypeScript, AI SDK, Gemini, OpenAI, Ollama, Vitest | [juansito17/Editor_WORD](https://github.com/juansito17/Editor_WORD) |
+| **WarpSymbolic** | Regresión simbólica con programación genética en GPU: evoluciona poblaciones de fórmulas en paralelo y entrega expresiones en SymPy con API estilo scikit-learn y evaluación con SRBench. | Python, PyTorch, CUDA, C++, pytest | [juansito17/RegresionSimbolica-PG](https://github.com/juansito17/RegresionSimbolica-PG) |
+| **UrabáGo** | Plataforma de pedidos y domicilios en tiempo real con cuatro roles (cliente, comercio, repartidor y administrador) con seguimiento por mapas y WebSockets. | React Native, Expo, React, Node.js, Express, Socket.io, PostgreSQL, PostGIS | Privado |
+| **N reinas en GPU** | Solucionadores en CUDA y estimadores por muestreo (SIS y AMS) para el conteo de soluciones de N reinas (OEIS A000170) y nightriders (OEIS A190393). | CUDA, Python | Privado |
 
-## Actualizar la actividad de GitHub
+---
 
-La sección «Actividad en GitHub» es una foto fija dentro de `index.html`, así que la página no hace peticiones a GitHub. Contiene las cifras, el calendario del último año y la tabla por mes. Para actualizarla, ten `gh` con la sesión iniciada en tu cuenta y ejecuta desde esta carpeta:
+## Estructura
 
+```text
+.
+├── index.html                        # Sitio completo en HTML y CSS sin dependencias externas ni rastreadores
+├── img/                              # Capturas y animaciones de SeñaCol (con versiones *-quieto.png para movimiento reducido)
+├── scripts/actualizar_actividad.py   # Generador del calendario y cifras de actividad en GitHub
+└── .nojekyll                         # Desactiva el procesamiento Jekyll en GitHub Pages
 ```
-python scripts/actualizar_actividad.py
-```
 
-El script reescribe lo que hay entre `<!-- actividad:inicio -->` y `<!-- actividad:fin -->`. Después sube el cambio de `index.html`.
+## Uso local
 
-## Verla en local
+Abre `index.html` directamente en el navegador o levanta un servidor estático desde esta carpeta:
 
-Abre `index.html` en el navegador o, desde esta carpeta:
-
-```
+```bash
 python -m http.server 8000
 ```
 
-y entra a http://localhost:8000.
+Luego visita `http://localhost:8000`.
+
+## Actualizar actividad de GitHub
+
+La sección **Actividad en GitHub** está incrustada como HTML estático dentro de `index.html` (entre `<!-- actividad:inicio -->` y `<!-- actividad:fin -->`) para evitar peticiones externas desde el navegador.
+
+Con `gh` (GitHub CLI) autenticado en la cuenta, ejecuta:
+
+```bash
+python scripts/actualizar_actividad.py
+```
+
+Después haz commit y sube los cambios de `index.html`.
 
 ## Créditos
 
-- Datos de entrenamiento y prueba: corpus LSC50, LSC-54 y LSC70 de Lengua de Señas Colombiana.
-- Personaje del avatar hecho con MPFB2 (MakeHuman).
+- **Datos de entrenamiento y prueba de SeñaCol:** corpus LSC50, LSC-54 y LSC70 de Lengua de Señas Colombiana.
+- **Avatar 3D:** personaje creado con MPFB2 (MakeHuman).
